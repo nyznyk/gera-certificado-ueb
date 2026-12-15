@@ -1,5 +1,5 @@
 // mudar o numero do v a cada atualizacao
-const CACHE_NAME = 'certificados-escoteiros-v8';
+const CACHE_NAME = 'certificados-escoteiros-v9';
 
 // lista de todos os arquivos p celular guardar na memória
 const ASSETS = [
