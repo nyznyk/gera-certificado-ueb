@@ -157,3 +157,15 @@ button:active {
     grid-template-columns: 1fr;
   }
 }
+.aviso-arrastar {
+    background-color: #e7f3ff;
+    color: #004085;
+    border: 1px solid #b8daff;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    margin: 15px auto 8px auto;
+    max-width: fit-content;
+}
